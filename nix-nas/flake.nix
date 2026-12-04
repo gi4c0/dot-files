@@ -24,6 +24,10 @@
     photo-gallery.url = "git+ssh://git@github.com/gi4c0/photo-gallery?ref=main";
     photo-gallery.inputs.nixpkgs.follows = "nixpkgs";
 
+    # BrainRAM sync server (services.brainram)
+    brainram.url = "git+ssh://git@github.com/gi4c0/BrainRAM?ref=main&dir=backend";
+    brainram.inputs.nixpkgs.follows = "nixpkgs";
+
     home-manager = {
       url = "github:nix-community/home-manager/release-26.05";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -52,12 +56,14 @@
         ./apps/rtorrent.nix
         ./apps/spend-tracker.nix
         ./apps/photo-gallery.nix
+        ./apps/brainram.nix
         ./modules/ugos-protection.nix
         ./modules/fan-control.nix
         kosync.nixosModules.x86_64-linux.default
         inputs.music-bot.nixosModules.default
         inputs.spend-tracker.nixosModules.default
         inputs.photo-gallery.nixosModules.default
+        inputs.brainram.nixosModules.default
         sops-nix.nixosModules.sops
         home-manager.nixosModules.home-manager
         {
