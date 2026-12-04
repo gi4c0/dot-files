@@ -1,5 +1,28 @@
 {
   "nodes": {
+    "brainram": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "dir": "backend",
+        "lastModified": 1796425701,
+        "narHash": "sha256-iX3/xdTsVUOk3jgBmOP7C0RliBsfv225oYnheY0Ah0w=",
+        "ref": "main",
+        "rev": "131465321c8f415f4bb5709b7219d5f7de4eadfa",
+        "revCount": 9,
+        "type": "git",
+        "url": "ssh://git@github.com/gi4c0/BrainRAM"
+      },
+      "original": {
+        "dir": "backend",
+        "ref": "main",
+        "type": "git",
+        "url": "ssh://git@github.com/gi4c0/BrainRAM"
+      }
+    },
     "flake-utils": {
       "inputs": {
         "systems": "systems"
@@ -158,6 +181,7 @@
     },
     "root": {
       "inputs": {
+        "brainram": "brainram",
         "home-manager": "home-manager",
         "kosync": "kosync",
         "music-bot": "music-bot",
