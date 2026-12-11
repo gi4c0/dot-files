@@ -36,11 +36,13 @@ in
     '';
   };
 
+  # Watch dirs are group-writable so the music bot (group users) can add
+  # torrents through /movie and /show.
   systemd.tmpfiles.rules = [
     "d /home/nas/Downloads 0755 nas users -"
     "d ${watchDir} 0755 nas users -"
-    "d ${watchDir}/movies 0755 nas users -"
-    "d ${watchDir}/shows 0755 nas users -"
+    "d ${watchDir}/movies 0775 nas users -"
+    "d ${watchDir}/shows 0775 nas users -"
     "d ${mediaDir}/downloads 0755 nas users -"
     "d ${mediaDir}/movies 0755 nas users -"
     "d ${mediaDir}/shows 0755 nas users -"

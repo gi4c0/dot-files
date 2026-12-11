@@ -22,6 +22,11 @@
     user = "navidrome";
     group = "navidrome";
     allowedUsernames = [ "mr_pan4" ];
+    # /movie and /show drop .torrent files into rTorrent's watch dirs
+    # (apps/rtorrent.nix). The bot joins rTorrent's group (users) via
+    # torrentStatus, and those dirs are group-writable.
+    movieTorrentDir = "/home/nas/Downloads/torrents/movies";
+    showTorrentDir = "/home/nas/Downloads/torrents/shows";
     environmentFile = config.sops.secrets."music_bot_env".path;
     ytDlpPackage = inputs.nixpkgs-unstable.legacyPackages.${pkgs.stdenv.hostPlatform.system}.yt-dlp;
   };
