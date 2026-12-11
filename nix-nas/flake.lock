@@ -91,11 +91,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1792958950,
-        "narHash": "sha256-S0zb8yQsUfkU0vBLWLX8rX4JqoGf7Nsekidhv8yWVl8=",
+        "lastModified": 1797022348,
+        "narHash": "sha256-7z5F9o9foqFMSaEeCs2Emu6qYTnht5UQ/+YE4RGP/3g=",
         "ref": "master",
-        "rev": "bb5c691c96890d13fa437b989f7a85c5c838cac4",
-        "revCount": 6,
+        "rev": "b7aeed8c9b9790bb1a67e6f2f86a429299c86846",
+        "revCount": 8,
         "type": "git",
         "url": "ssh://git@github.com/gi4c0/music_bot"
       },
