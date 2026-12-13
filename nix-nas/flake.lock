@@ -220,11 +220,11 @@
       },
       "locked": {
         "dir": "backend",
-        "lastModified": 1797194440,
-        "narHash": "sha256-VhTiiNv56VIaUSNlQZ+hkpQ1K3Edgu4+a8elSPQ/LIY=",
+        "lastModified": 1797196838,
+        "narHash": "sha256-lnDXuRh+kAC10n95R7EyutMhtW4Z+/buTXDHLGl37Sw=",
         "ref": "main",
-        "rev": "fc472fe656d5a4f3ac96139c683a9826c11dfe28",
-        "revCount": 63,
+        "rev": "4ce2e8d6c6baab0679d145b6704d17f156ab974f",
+        "revCount": 68,
         "type": "git",
         "url": "ssh://git@github.com/gi4c0/family_app"
       },
