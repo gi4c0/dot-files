@@ -128,6 +128,19 @@ in
         chmod 755 /var/lib/tailscale /var/lib/tailscale/certs
         chmod 644 /var/lib/tailscale/certs/*
         ''}";
+        # Reload nginx so it serves the renewed cert. --no-block avoids a
+        # deadlock at boot, when nginx's start job is ordered after this unit.
+        ExecStartPost = "${pkgs.systemd}/bin/systemctl --no-block try-reload-or-restart nginx.service";
+    };
+  };
+
+  # Tailscale certs last ~90 days; `tailscale cert` renews when near expiry.
+  systemd.timers.tailscale-cert = {
+    wantedBy = [ "timers.target" ];
+    timerConfig = {
+      OnCalendar = "daily";
+      Persistent = true;
+      RandomizedDelaySec = "1h";
     };
   };
 
