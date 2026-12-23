@@ -51,7 +51,7 @@
         ./apps/navidrome.nix
         ./apps/books.nix
         ./apps/jellyfin.nix
-        ./apps/teslamate.nix
+        # ./apps/teslamate.nix # disabled: constant Postgres writes to the HDDs; data kept in /mnt/storage/teslamate
         ./apps/music-bot.nix
         ./apps/rtorrent.nix
         ./apps/spend-tracker.nix
