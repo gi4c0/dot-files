@@ -12,12 +12,12 @@ let
   jellyfinBackendPort = 8096;
 in
 {
-  # Jellyfin media server. Binds 0.0.0.0:8096, but the firewall only
-  # allows port 22, so it is only reachable over Tailscale;
+  # Jellyfin media server. Binds 0.0.0.0:8096 and is open to the LAN, so
+  # devices without Tailscale (the TV) can reach it;
   # anything not set here can be configured from the web UI.
   services.jellyfin = {
     enable = true;
-    openFirewall = false;
+    openFirewall = true;
   };
 
   # Hardware transcoding (Intel QuickSync): allow access to the GPU
